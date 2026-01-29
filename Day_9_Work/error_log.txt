@@ -1,0 +1,3 @@
+2026-01-29 21:13:50,264 - DEBUG - Input values are: 34 and 7
+2026-01-29 21:13:50,265 - DEBUG - Result is : 4.857142857142857
+2026-01-29 21:13:50,265 - INFO - Division performed successfully. Result: 4.857142857142857
